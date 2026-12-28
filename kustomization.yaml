@@ -1,0 +1,18 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: inno
+resources:
+  - namespace.yaml
+  - config.yaml
+  - infra/auth-postgres.yaml
+  - infra/user-postgres.yaml
+  - infra/order-postgres.yaml
+  - infra/redis.yaml
+  - infra/payment-mongo.yaml
+  - infra/kafka.yaml
+  - apps/auth-service.yaml
+  - apps/user-service.yaml
+  - apps/order-service.yaml
+  - apps/payment-service.yaml
+  - apps/api-gateway.yaml
+  - ingress.yaml
